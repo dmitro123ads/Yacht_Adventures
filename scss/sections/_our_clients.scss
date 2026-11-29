@@ -35,3 +35,42 @@
     font-size: 14px;
     font-weight: 400;
 }
+
+
+@media(min-width: 1024px) {
+
+.our-clients-bg{
+    position: absolute;
+    top: 150px;
+    left: 32px;
+    width: 426px;
+    height: 598px;
+}
+.our-clients-man{
+    width: 233px;
+    top: 183px;
+    left: 337px;
+}
+.our-clients-buble{
+    width: 149px;
+    top: 183px;
+    left: 64px;
+}
+.our-clients-text{
+    top: 230px;
+    left: 64px;
+}
+.price{
+    top: 579px;
+    left: 64px;
+    font-size: 60px;
+}
+.our-clients-booking{
+    top: 625px;
+    left: 200px;
+    font-size: 18px;
+    letter-spacing: -4,5%;
+    font-weight: 400;
+    width: 230px;
+}
+}

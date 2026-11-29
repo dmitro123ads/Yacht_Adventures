@@ -36,3 +36,36 @@ mark{
     border: 1px solid var(--white);
     color: var(--white);
 }
+
+
+@media(min-width: 1024px) {
+
+    .desktop-cont{
+        display: flex;
+        flex-direction: row-reverse;
+        margin-bottom: 240px;
+    }
+    .hero{
+        width: 545px;
+        height: 360px;
+        padding: 132px 32px;
+    }
+    .hero-title{
+        font-size: 60px;
+        line-height: 110%;
+        font-weight: 500;
+    }
+    .hero-text{
+        font-size: 16px;
+    }
+    .hero-but1 {
+        font-size: 18px;
+        width: 150px;
+        height: 48px;
+    }
+    .hero-but2 {
+        font-size: 18px;
+        width: 117px;
+        height: 48px;
+    }
+}

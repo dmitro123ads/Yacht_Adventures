@@ -97,6 +97,38 @@ a {
   margin-bottom: 10px;
 }
 
+@media (min-width: 1024px) {
+  .line {
+    margin: 32px;
+    margin-bottom: 5px;
+    padding-bottom: 22px;
+  }
+  .logo-name {
+    font-size: 20px;
+    width: 230px;
+  }
+  .logo-img {
+    width: 23px;
+    height: 23px;
+  }
+  .nav-list {
+    display: flex;
+    color: var(--white);
+    list-style: none;
+    gap: 24px;
+    font-weight: 700;
+    font-size: 14px;
+    margin: 0 auto;
+    padding-top: 5px;
+    margin-left: 928px;
+  }
+  .burger_cont {
+    display: none;
+  }
+  .burg-closed {
+    display: none;
+  }
+}
 .hero-title {
   font-size: 36px;
   color: var(--white);
@@ -141,6 +173,36 @@ mark {
   color: var(--white);
 }
 
+@media (min-width: 1024px) {
+  .desktop-cont {
+    display: flex;
+    flex-direction: row-reverse;
+    margin-bottom: 240px;
+  }
+  .hero {
+    width: 545px;
+    height: 360px;
+    padding: 132px 32px;
+  }
+  .hero-title {
+    font-size: 60px;
+    line-height: 110%;
+    font-weight: 500;
+  }
+  .hero-text {
+    font-size: 16px;
+  }
+  .hero-but1 {
+    font-size: 18px;
+    width: 150px;
+    height: 48px;
+  }
+  .hero-but2 {
+    font-size: 18px;
+    width: 117px;
+    height: 48px;
+  }
+}
 :root {
   --main_backgroun: #11131F;
   --white: #f6f5ef;
@@ -191,6 +253,42 @@ mark {
   font-weight: 400;
 }
 
+@media (min-width: 1024px) {
+  .our-clients-bg {
+    position: absolute;
+    top: 150px;
+    left: 32px;
+    width: 426px;
+    height: 598px;
+  }
+  .our-clients-man {
+    width: 233px;
+    top: 183px;
+    left: 337px;
+  }
+  .our-clients-buble {
+    width: 149px;
+    top: 183px;
+    left: 64px;
+  }
+  .our-clients-text {
+    top: 230px;
+    left: 64px;
+  }
+  .price {
+    top: 579px;
+    left: 64px;
+    font-size: 60px;
+  }
+  .our-clients-booking {
+    top: 625px;
+    left: 200px;
+    font-size: 18px;
+    letter-spacing: -4, 5%;
+    font-weight: 400;
+    width: 230px;
+  }
+}
 .info {
   padding: 20px;
   color: var(--white);
@@ -230,6 +328,27 @@ mark {
   letter-spacing: -2%;
 }
 
+@media (min-width: 1024px) {
+  .info {
+    padding: 32px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 300px;
+  }
+  .info-title {
+    font-size: 32px;
+    width: 514px;
+    font-weight: 500;
+    line-height: 120%;
+  }
+  .info-cont {
+    width: 400px;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: -2%;
+    padding-left: 200px;
+  }
+}
 .yacht-rental {
   padding: 20px;
 }

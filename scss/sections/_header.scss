@@ -94,3 +94,38 @@ a {
 .links{
     margin-bottom: 10px ;
 }
+
+@media(min-width: 1024px) {
+    
+    .line{
+        margin: 32px;
+        margin-bottom: 5px;
+        padding-bottom: 22px;
+    }
+    .logo-name{
+        font-size: 20px;
+        width: 230px;
+    }
+    .logo-img{
+        width: 23px;
+        height: 23px;
+    }
+    .nav-list{
+        display: flex;
+        color: var(--white);
+        list-style: none;
+        gap: 24px;
+        font-weight: 700;
+        font-size: 14px;
+        margin: 0 auto;
+        padding-top: 5px;
+        margin-left: 928px;
+    }
+    .burger_cont{
+        display: none;
+       
+    }
+    .burg-closed{
+        display: none;
+    }
+}
