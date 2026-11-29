@@ -1,11 +1,46 @@
 footer{
-    
+    padding: 20px;
 }
 .line-bot{
     border-top: 1px;
     display: flex;
-    margin: 20px;
+    margin: 20px 0px;
     padding-top: 40px;
     margin-top: 10px;
     border-top: #F6F5EF33 1px solid;
+}
+.nav-footer{
+    color: var(--white);
+    list-style: none;
+    padding: 0;
+    margin-top: 40px;
+    
+}
+.nav-footer li{
+    margin-bottom: 14px;
+}
+.social-title{
+    color: var(--white);
+    font-weight: 700;
+    font-size: 14px;
+    margin-top: 40px;
+
+}
+.social-icons{
+    width: 32px;
+    margin-right: 14px;
+    margin-top: 14px;
+}
+.agreament{
+    display: flex;
+    gap: 20px;
+    font-weight: 400;
+    font-size: 14px;
+    justify-content: center;
+    
+}
+.agreament a{
+    margin: 40px 0px 0px 0px ;
+    color: var(--half_white);
+    text-decoration: none;
 }
