@@ -63,3 +63,22 @@ form{
     line-height: 140%;
     letter-spacing: -2%;
 }
+@media(min-width: 1024px) {
+    .rent-form{
+
+  
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 184px;
+  }
+  .form-title{
+    font-size: 60px;
+  }
+  .rent-form-title{
+    width: 282px;
+  }
+  .rental-but{
+    margin-left: 0px;
+    margin-top: 50px;
+  }
+}

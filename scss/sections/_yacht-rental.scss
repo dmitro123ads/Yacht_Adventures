@@ -22,3 +22,25 @@
     border: 1px solid var(--white);
     color: var(--white);
 }
+
+@media(min-width: 1024px) {
+
+    .rental-yacht-bg{
+    z-index: -100;
+    position: absolute;
+    left: 372px;
+    width: 260px;
+    top: 1704px;
+}
+.yacht-rental-title{
+    font-size: 100px;
+    margin: 0 auto;
+    width: 882px;
+}
+.rental-but{
+    margin-left: 299px;
+    width: 153px;
+    height: 48px;
+    font-size: 18px;
+}
+}

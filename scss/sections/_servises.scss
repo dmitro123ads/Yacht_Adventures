@@ -1,16 +1,18 @@
-.servises{
+.servises {
     padding: 18px;
 }
-.serv1{
+
+.serv1 {
     background-image: url(/img/dive.webp);
     background-size: cover;
-    border-radius: 20px;
+    border-radius: 60px;
     width: 300px;
     height: 300px;
     padding: 20px;
     margin-bottom: 24px;
 }
-.serv2{
+
+.serv2 {
     background-image: url(/img/fish.webp);
     background-size: cover;
     border-radius: 20px;
@@ -19,7 +21,8 @@
     padding: 20px;
     margin-bottom: 24px;
 }
-.serv3{
+
+.serv3 {
     background-image: url(/img/sunb.webp);
     background-size: cover;
     border-radius: 20px;
@@ -28,7 +31,7 @@
     padding: 20px;
 }
 
-.serv-but{
+.serv-but {
     background-color: var(--white);
     width: 130px;
     height: 43px;
@@ -37,4 +40,41 @@
     color: black;
     margin-right: 4px;
     margin-top: 250px;
+}
+
+@media(min-width: 1024px) {
+
+    .servises {
+        margin-top: 100px;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        padding: 32px;
+    }
+
+    .serv1 {
+        width: 812px;
+        height: 732px;
+    }
+    .serv-but1{
+        margin-top: 666px;
+        margin-left: 32px;
+    }
+    .serv2{
+        width: 540px;
+        height: 528px;
+        margin-top: 200px;
+    }
+    .serv-but2{
+        margin-top: 470px;
+    }
+    .serv3{
+        width: 486px;
+        height: 402px;
+        margin-left: 300px;
+        justify-self: center;
+    }
+    .serv-but3{
+        margin-top: 345px;
+    }
+
 }

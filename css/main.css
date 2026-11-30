@@ -316,6 +316,11 @@ mark {
   width: 160px;
 }
 
+.info-yachta {
+  width: 340px;
+  margin-bottom: 24px;
+}
+
 .info-yacht {
   width: 340px;
   margin-bottom: 24px;
@@ -334,6 +339,7 @@ mark {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 300px;
+    margin-bottom: 500px;
   }
   .info-title {
     font-size: 32px;
@@ -346,7 +352,21 @@ mark {
     font-size: 16px;
     line-height: 140%;
     letter-spacing: -2%;
-    padding-left: 200px;
+    padding-left: 35%;
+  }
+  .info-yachta {
+    position: absolute;
+    width: 533px;
+    height: 473px;
+    top: 1200px;
+    left: 372px;
+  }
+  .info-yacht {
+    position: absolute;
+    width: 308px;
+    height: 289px;
+    top: 1450px;
+    left: 32px;
   }
 }
 .yacht-rental {
@@ -377,11 +397,47 @@ mark {
   color: var(--white);
 }
 
+@media (min-width: 1024px) {
+  .rental-yacht-bg {
+    z-index: -100;
+    position: absolute;
+    left: 372px;
+    width: 260px;
+    top: 1704px;
+  }
+  .yacht-rental-title {
+    font-size: 100px;
+    margin: 0 auto;
+    width: 882px;
+  }
+  .rental-but {
+    margin-left: 299px;
+    width: 153px;
+    height: 48px;
+    font-size: 18px;
+  }
+}
 .yacht-cards {
   padding: 20px;
 }
 
 .card1 {
+  background-color: var(--card_bg);
+  height: 439px;
+  border-radius: 20px;
+  padding: 18px;
+}
+
+.card2 {
+  display: none;
+  background-color: var(--card_bg);
+  height: 439px;
+  border-radius: 20px;
+  padding: 18px;
+}
+
+.card3 {
+  display: none;
   background-color: var(--card_bg);
   height: 439px;
   border-radius: 20px;
@@ -446,6 +502,64 @@ mark {
   width: 14px;
 }
 
+.desk-arrow {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .yacht-cards {
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr 5fr 5fr 5fr 1fr;
+    gap: 16px;
+  }
+  .desk-arrow {
+    display: block;
+    background-color: var(--main_backgroun);
+    width: 50px;
+    height: 36px;
+    border-radius: 60px;
+    border: 1px solid var(--white);
+    color: var(--white);
+    margin: 24px 7px;
+    align-self: center;
+  }
+  .desk-arrow1 {
+    display: block;
+    background-color: var(--main_backgroun);
+    width: 50px;
+    height: 36px;
+    border-radius: 60px;
+    border: 1px solid var(--white);
+    color: var(--white);
+    margin: 24px 7px;
+    align-self: center;
+  }
+  .arrows {
+    display: none;
+  }
+  .card1 {
+    width: 370px;
+    height: 500px;
+  }
+  .card2 {
+    display: block;
+    width: 370px;
+    height: 500px;
+  }
+  .card3 {
+    display: block;
+    width: 370px;
+    height: 500px;
+  }
+  .card1-img {
+    width: 369px;
+    height: 268px;
+  }
+  .card-title {
+    margin-bottom: 12px;
+  }
+}
 .servises {
   padding: 18px;
 }
@@ -453,7 +567,7 @@ mark {
 .serv1 {
   background-image: url(/img/dive.webp);
   background-size: cover;
-  border-radius: 20px;
+  border-radius: 60px;
   width: 300px;
   height: 300px;
   padding: 20px;
@@ -490,6 +604,39 @@ mark {
   margin-top: 250px;
 }
 
+@media (min-width: 1024px) {
+  .servises {
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding: 32px;
+  }
+  .serv1 {
+    width: 812px;
+    height: 732px;
+  }
+  .serv-but1 {
+    margin-top: 666px;
+    margin-left: 32px;
+  }
+  .serv2 {
+    width: 540px;
+    height: 528px;
+    margin-top: 200px;
+  }
+  .serv-but2 {
+    margin-top: 470px;
+  }
+  .serv3 {
+    width: 486px;
+    height: 402px;
+    margin-left: 300px;
+    justify-self: center;
+  }
+  .serv-but3 {
+    margin-top: 345px;
+  }
+}
 .form-title {
   color: var(--white);
   font-size: 36px;
@@ -566,6 +713,23 @@ form {
   letter-spacing: -2%;
 }
 
+@media (min-width: 1024px) {
+  .rent-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 184px;
+  }
+  .form-title {
+    font-size: 60px;
+  }
+  .rent-form-title {
+    width: 282px;
+  }
+  .rental-but {
+    margin-left: 0px;
+    margin-top: 50px;
+  }
+}
 .comment-cards {
   padding: 20px;
 }

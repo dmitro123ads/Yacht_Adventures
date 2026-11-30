@@ -1,44 +1,70 @@
-.yacht-cards{
+.yacht-cards {
     padding: 20px;
 }
-.card1{
+
+.card1 {
     background-color: var(--card_bg);
     height: 439px;
     border-radius: 20px;
     padding: 18px;
-    
+
 }
-.card1-img{
+
+.card2 {
+    display: none;
+    background-color: var(--card_bg);
+    height: 439px;
+    border-radius: 20px;
+    padding: 18px;
+
+}
+
+.card3 {
+    display: none;
+    background-color: var(--card_bg);
+    height: 439px;
+    border-radius: 20px;
+    padding: 18px;
+
+}
+
+.card1-img {
     width: 299px;
     height: 251px;
-    
+
 }
-.card-list{
+
+.card-list {
     list-style: none;
     color: var(--white);
     padding-left: 0;
 }
-.card-list li{
+
+.card-list li {
     margin-bottom: 5px;
     font-weight: 400;
 }
-.card-description{
+
+.card-description {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    
-    
+
+
 }
-.card-title{
+
+.card-title {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    
+
 }
-.card-title1{
+
+.card-title1 {
     color: var(--white);
     font-size: 16px;
 
 }
-.card-title2{
+
+.card-title2 {
     color: var(--half_white);
     font-size: 12px;
     text-align: center;
@@ -46,19 +72,85 @@
     padding-left: 50px;
     font-weight: 400;
 }
-.arrow{
+
+.arrow {
     background-color: var(--main_backgroun);
     width: 46px;
     height: 36px;
     border-radius: 60px;
     border: 1px solid var(--white);
     color: var(--white);
-    margin:24px 7px;
+    margin: 24px 7px;
 }
-.arrows{
+
+.arrows {
     text-align: center;
-    
+
 }
-.arrow-divader{
+
+.arrow-divader {
     width: 14px;
+}
+
+.desk-arrow {
+    display: none;
+}
+
+@media(min-width: 1024px) {
+
+    .yacht-cards {
+        margin-top: 100px;
+        display: grid;
+        grid-template-columns:1fr 5fr 5fr 5fr 1fr;
+        gap: 16px;
+    }
+
+    .desk-arrow {
+        display: block;
+        background-color: var(--main_backgroun);
+        width: 50px;
+        height: 36px;
+        border-radius: 60px;
+        border: 1px solid var(--white);
+        color: var(--white);
+        margin: 24px 7px;
+        align-self: center;
+    }
+.desk-arrow1 {
+        display: block;
+        background-color: var(--main_backgroun);
+        width: 50px;
+        height: 36px;
+        border-radius: 60px;
+        border: 1px solid var(--white);
+        color: var(--white);
+        margin: 24px 7px;
+        align-self: center;
+        
+    }
+    .arrows {
+        display: none;
+    }
+    .card1{
+        width: 370px;
+        height: 500px;
+    }
+    .card2 {
+        display: block;
+        width: 370px;
+        height: 500px;
+    }
+
+    .card3 {
+        display: block;
+        width: 370px;
+        height: 500px;
+    }
+    .card1-img{
+        width: 369px;
+        height: 268px;
+    }
+    .card-title{
+        margin-bottom: 12px;
+    }
 }
