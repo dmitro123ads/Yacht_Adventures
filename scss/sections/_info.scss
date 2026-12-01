@@ -30,7 +30,7 @@
     width: 340px;
     margin-bottom: 24px;}
 
-.info2{
+.info2-text{
     font-size: 14px;
     line-height: 140%;
     font-weight: 400;
@@ -74,4 +74,14 @@
     top: 1450px;
     left: 32px;
     }
+
+    .info2{
+        margin-bottom: 50px;
+    }
+    .info2-text{
+        font-size: 16px;
+        width: 270px;
+        justify-self: end;
+    }
+    
 }

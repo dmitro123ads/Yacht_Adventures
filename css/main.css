@@ -326,7 +326,7 @@ mark {
   margin-bottom: 24px;
 }
 
-.info2 {
+.info2-text {
   font-size: 14px;
   line-height: 140%;
   font-weight: 400;
@@ -367,6 +367,14 @@ mark {
     height: 289px;
     top: 1450px;
     left: 32px;
+  }
+  .info2 {
+    margin-bottom: 50px;
+  }
+  .info2-text {
+    font-size: 16px;
+    width: 270px;
+    justify-self: end;
   }
 }
 .yacht-rental {
@@ -411,10 +419,12 @@ mark {
     width: 882px;
   }
   .rental-but {
-    margin-left: 299px;
     width: 153px;
     height: 48px;
     font-size: 18px;
+  }
+  .yacht-rental {
+    padding: 32px 324px;
   }
 }
 .yacht-cards {
@@ -503,6 +513,10 @@ mark {
 }
 
 .desk-arrow {
+  display: none;
+}
+
+.desk-arrow1 {
   display: none;
 }
 
@@ -729,16 +743,39 @@ form {
     margin-left: 0px;
     margin-top: 50px;
   }
+  .form {
+    width: 570px;
+    height: 522px;
+    padding: 32px;
+    left: 40ch;
+  }
+  .form-modal {
+    font-size: 32px;
+    margin-bottom: 0px;
+  }
+  .form-text {
+    font-size: 16px;
+    margin-top: 0px;
+  }
+  .form .rent-form-img {
+    width: 338px;
+    height: 198px;
+    margin: 0 auto;
+  }
 }
 .comment-cards {
   padding: 20px;
 }
 
-.comment-card1 {
+.comment-card1, .comment-card2, .comment-card3 {
   background-color: var(--card_bg);
   padding: 24px 14px;
   text-align: center;
   border-radius: 20px;
+}
+
+.comment-card2, .comment-card3 {
+  display: none;
 }
 
 .comment-name {
@@ -772,13 +809,53 @@ form {
   margin: 0 auto;
 }
 
+@media (min-width: 1024px) {
+  .comment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+  .comment-cards {
+    padding: 32px;
+  }
+  .comment-card2, .comment-card3, .comment-card1 {
+    display: block;
+    padding: 32px;
+    height: 230px;
+  }
+  .check-comments {
+    display: none;
+  }
+  .comment-name {
+    font-size: 20px;
+  }
+  .comment-face {
+    width: 56px;
+  }
+  .comment-text {
+    font-size: 18px;
+  }
+}
+.arrow-up {
+  width: 40px;
+  height: 40px;
+  background-color: var(--half_white);
+  border: none;
+  border-radius: 8px;
+  color: white;
+}
+
+.arrow-but {
+  text-align: end;
+  padding-right: 20px;
+}
+
 footer {
   padding: 20px;
 }
 
 .line-bot {
   border-top: 1px;
-  display: flex;
   margin: 20px 0px;
   padding-top: 40px;
   margin-top: 10px;
@@ -821,4 +898,34 @@ footer {
   margin: 40px 0px 0px 0px;
   color: var(--half_white);
   text-decoration: none;
+}
+
+@media (min-width: 1024px) {
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .arrow-but {
+    padding-right: 32px;
+  }
+  .nav-footer {
+    margin-top: 0px;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+  }
+  .social-title {
+    margin-top: 0px;
+    margin-right: 75px;
+  }
+  .social-icons {
+    width: 40px;
+  }
+  .arrow-up {
+    width: 68px;
+    height: 68px;
+  }
+  .social {
+    text-align: end;
+  }
 }
